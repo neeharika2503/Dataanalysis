@@ -1,0 +1,1 @@
+This repository contains the code and resources for a comprehensive data analysis and visualization project focused on a sales dataset. The project demonstrates the full data analysis lifecycle, from data generation and cleaning to deriving key business insights and creating a compelling visualization dashboard.
